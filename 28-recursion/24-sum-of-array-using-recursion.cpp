@@ -1,0 +1,24 @@
+#include<iostream>
+using namespace std;
+
+int sumArray(int arr[], int n){
+    if(n==0){
+        return 0;
+    }
+    return arr[n-1] + sumArray(arr, n-1);
+}
+int main(){
+    int n;
+    int arr[100];
+
+    cout << "Enter array size: ";
+    cin >> n;
+
+    cout << "Enter array elements: ";
+    for(int i=0; i<n; i++){
+        cin >> arr[i];
+    }
+    cout << "Sum of array: " << sumArray(arr, n);
+
+    return 0;
+}
